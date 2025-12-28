@@ -1,0 +1,18 @@
+# Global
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# Node
+**/node_modules/
